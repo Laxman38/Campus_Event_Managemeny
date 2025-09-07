@@ -1,0 +1,238 @@
+2025-09-07 10:13:12 [INFO]: 🌱 Starting database seeding...
+2025-09-07 10:13:12 [INFO]: 📚 Inserting colleges...
+2025-09-07 10:13:12 [INFO]: ✅ Inserted 5 colleges
+2025-09-07 10:13:12 [INFO]: 🎪 Inserting events...
+2025-09-07 10:13:12 [INFO]: ✅ Inserted 25 events
+2025-09-07 10:13:12 [INFO]: 👥 Inserting students...
+2025-09-07 10:13:15 [INFO]: ✅ Inserted 500 students
+2025-09-07 10:13:15 [INFO]: 📝 Generating registrations, attendance, and feedback...
+2025-09-07 10:13:37 [INFO]: ✅ Generated 2862 registrations
+2025-09-07 10:18:00 [INFO]: 🚀 Campus Event Management Server running on port 3000
+2025-09-07 10:18:01 [INFO]: 📱 Environment: development
+2025-09-07 10:18:01 [INFO]: 🗄️  Database: MySQL
+2025-09-07 10:18:01 [INFO]: 🌐 API Documentation: http://localhost:3000/api
+2025-09-07 10:18:01 [INFO]: ❤️  Health Check: http://localhost:3000/health
+2025-09-07 10:18:01 [INFO]: ✅ All systems operational!
+2025-09-07 10:18:01 [INFO]: 📋 Available API Endpoints:
+2025-09-07 10:18:01 [INFO]:    GET  /api - API overview
+2025-09-07 10:18:01 [INFO]:    GET  /api/events - List events (supports filtering)
+2025-09-07 10:18:01 [INFO]:    POST /api/events/:id/register - Register for event
+2025-09-07 10:18:01 [INFO]:    GET  /api/students/most-active - Top active students (BONUS)
+2025-09-07 10:18:01 [INFO]:    POST /api/attendance/mark - Mark attendance
+2025-09-07 10:18:01 [INFO]:    POST /api/feedback - Submit feedback
+2025-09-07 10:18:01 [INFO]:    GET  /api/reports/events/flexible - Flexible reporting (BONUS)
+2025-09-07 10:20:25 [INFO]: GET /api/events - IP: ::1
+2025-09-07 10:24:48 [INFO]: 🚀 Campus Event Management Server running on port 3000
+2025-09-07 10:24:48 [INFO]: 📱 Environment: development
+2025-09-07 10:24:48 [INFO]: 🗄️  Database: MySQL
+2025-09-07 10:24:48 [INFO]: 🌐 API Documentation: http://localhost:3000/api
+2025-09-07 10:24:48 [INFO]: ❤️  Health Check: http://localhost:3000/health
+2025-09-07 10:24:48 [INFO]: ✅ All systems operational!
+2025-09-07 10:24:48 [INFO]: 📋 Available API Endpoints:
+2025-09-07 10:24:48 [INFO]:    GET  /api - API overview
+2025-09-07 10:24:48 [INFO]:    GET  /api/events - List events (supports filtering)
+2025-09-07 10:24:48 [INFO]:    POST /api/events/:id/register - Register for event
+2025-09-07 10:24:48 [INFO]:    GET  /api/students/most-active - Top active students (BONUS)
+2025-09-07 10:24:48 [INFO]:    POST /api/attendance/mark - Mark attendance
+2025-09-07 10:24:48 [INFO]:    POST /api/feedback - Submit feedback
+2025-09-07 10:24:48 [INFO]:    GET  /api/reports/events/flexible - Flexible reporting (BONUS)
+2025-09-07 10:25:24 [INFO]: GET /api/events - IP: ::1
+2025-09-07 10:25:57 [INFO]: GET /api/students/most-active - IP: ::1
+2025-09-07 10:29:59 [INFO]: 🚀 Campus Event Management Server running on port 3000
+2025-09-07 10:29:59 [INFO]: 📱 Environment: development
+2025-09-07 10:29:59 [INFO]: 🗄️  Database: MySQL
+2025-09-07 10:29:59 [INFO]: 🌐 API Documentation: http://localhost:3000/api
+2025-09-07 10:29:59 [INFO]: ❤️  Health Check: http://localhost:3000/health
+2025-09-07 10:29:59 [INFO]: ✅ All systems operational!
+2025-09-07 10:29:59 [INFO]: 📋 Available API Endpoints:
+2025-09-07 10:29:59 [INFO]:    GET  /api - API overview
+2025-09-07 10:29:59 [INFO]:    GET  /api/events - List events (supports filtering)
+2025-09-07 10:29:59 [INFO]:    POST /api/events/:id/register - Register for event
+2025-09-07 10:29:59 [INFO]:    GET  /api/students/most-active - Top active students (BONUS)
+2025-09-07 10:29:59 [INFO]:    POST /api/attendance/mark - Mark attendance
+2025-09-07 10:29:59 [INFO]:    POST /api/feedback - Submit feedback
+2025-09-07 10:29:59 [INFO]:    GET  /api/reports/events/flexible - Flexible reporting (BONUS)
+2025-09-07 10:30:04 [INFO]: GET /api/students/most-active - IP: ::1
+2025-09-07 10:30:37 [INFO]: SIGINT received, shutting down gracefully
+2025-09-07 10:32:42 [INFO]: 🚀 Campus Event Management Server running on port 3000
+2025-09-07 10:32:42 [INFO]: 📱 Environment: development
+2025-09-07 10:32:42 [INFO]: 🗄️  Database: MySQL
+2025-09-07 10:32:42 [INFO]: 🌐 API Documentation: http://localhost:3000/api
+2025-09-07 10:32:42 [INFO]: ❤️  Health Check: http://localhost:3000/health
+2025-09-07 10:32:42 [INFO]: ✅ All systems operational!
+2025-09-07 10:32:42 [INFO]: 📋 Available API Endpoints:
+2025-09-07 10:32:42 [INFO]:    GET  /api - API overview
+2025-09-07 10:32:42 [INFO]:    GET  /api/events - List events (supports filtering)
+2025-09-07 10:32:42 [INFO]:    POST /api/events/:id/register - Register for event
+2025-09-07 10:32:42 [INFO]:    GET  /api/students/most-active - Top active students (BONUS)
+2025-09-07 10:32:42 [INFO]:    POST /api/attendance/mark - Mark attendance
+2025-09-07 10:32:42 [INFO]:    POST /api/feedback - Submit feedback
+2025-09-07 10:32:42 [INFO]:    GET  /api/reports/events/flexible - Flexible reporting (BONUS)
+2025-09-07 10:32:47 [INFO]: GET /api/students/most-active - IP: ::1
+2025-09-07 10:33:00 [INFO]: SIGINT received, shutting down gracefully
+2025-09-07 10:33:11 [INFO]: 🚀 Campus Event Management Server running on port 3000
+2025-09-07 10:33:11 [INFO]: 📱 Environment: development
+2025-09-07 10:33:11 [INFO]: 🗄️  Database: MySQL
+2025-09-07 10:33:11 [INFO]: 🌐 API Documentation: http://localhost:3000/api
+2025-09-07 10:33:11 [INFO]: ❤️  Health Check: http://localhost:3000/health
+2025-09-07 10:33:11 [INFO]: ✅ All systems operational!
+2025-09-07 10:33:11 [INFO]: 📋 Available API Endpoints:
+2025-09-07 10:33:11 [INFO]:    GET  /api - API overview
+2025-09-07 10:33:11 [INFO]:    GET  /api/events - List events (supports filtering)
+2025-09-07 10:33:11 [INFO]:    POST /api/events/:id/register - Register for event
+2025-09-07 10:33:11 [INFO]:    GET  /api/students/most-active - Top active students (BONUS)
+2025-09-07 10:33:11 [INFO]:    POST /api/attendance/mark - Mark attendance
+2025-09-07 10:33:11 [INFO]:    POST /api/feedback - Submit feedback
+2025-09-07 10:33:11 [INFO]:    GET  /api/reports/events/flexible - Flexible reporting (BONUS)
+2025-09-07 10:33:16 [INFO]: GET /api/students/most-active - IP: ::1
+2025-09-07 10:33:20 [INFO]: SIGINT received, shutting down gracefully
+2025-09-07 10:34:16 [INFO]: 🚀 Campus Event Management Server running on port 3000
+2025-09-07 10:34:16 [INFO]: 📱 Environment: development
+2025-09-07 10:34:16 [INFO]: 🗄️  Database: MySQL
+2025-09-07 10:34:16 [INFO]: 🌐 API Documentation: http://localhost:3000/api
+2025-09-07 10:34:16 [INFO]: ❤️  Health Check: http://localhost:3000/health
+2025-09-07 10:34:16 [INFO]: ✅ All systems operational!
+2025-09-07 10:34:16 [INFO]: 📋 Available API Endpoints:
+2025-09-07 10:34:16 [INFO]:    GET  /api - API overview
+2025-09-07 10:34:16 [INFO]:    GET  /api/events - List events (supports filtering)
+2025-09-07 10:34:16 [INFO]:    POST /api/events/:id/register - Register for event
+2025-09-07 10:34:16 [INFO]:    GET  /api/students/most-active - Top active students (BONUS)
+2025-09-07 10:34:16 [INFO]:    POST /api/attendance/mark - Mark attendance
+2025-09-07 10:34:16 [INFO]:    POST /api/feedback - Submit feedback
+2025-09-07 10:34:16 [INFO]:    GET  /api/reports/events/flexible - Flexible reporting (BONUS)
+2025-09-07 10:34:21 [INFO]: GET /api/students/most-active - IP: ::1
+2025-09-07 10:34:51 [INFO]: GET /api/reports/events/flexible - IP: ::1
+2025-09-07 10:54:35 [INFO]: 🚀 Campus Event Management Server running on port 3000
+2025-09-07 10:54:35 [INFO]: 📱 Environment: development
+2025-09-07 10:54:35 [INFO]: 🗄️  Database: MySQL
+2025-09-07 10:54:35 [INFO]: 🌐 API Documentation: http://localhost:3000/api
+2025-09-07 10:54:35 [INFO]: ❤️  Health Check: http://localhost:3000/health
+2025-09-07 10:54:35 [INFO]: ✅ All systems operational!
+2025-09-07 10:54:35 [INFO]: 📋 Available API Endpoints:
+2025-09-07 10:54:35 [INFO]:    GET  /api - API overview
+2025-09-07 10:54:35 [INFO]:    GET  /api/events - List events (supports filtering)
+2025-09-07 10:54:35 [INFO]:    POST /api/events/:id/register - Register for event
+2025-09-07 10:54:35 [INFO]:    GET  /api/students/most-active - Top active students (BONUS)
+2025-09-07 10:54:35 [INFO]:    POST /api/attendance/mark - Mark attendance
+2025-09-07 10:54:35 [INFO]:    POST /api/feedback - Submit feedback
+2025-09-07 10:54:35 [INFO]:    GET  /api/reports/events/flexible - Flexible reporting (BONUS)
+2025-09-07 10:54:40 [INFO]: GET /api/reports/events/flexible - IP: ::1
+2025-09-07 10:58:05 [INFO]: 🚀 Campus Event Management Server running on port 3000
+2025-09-07 10:58:05 [INFO]: 📱 Environment: development
+2025-09-07 10:58:05 [INFO]: 🗄️  Database: MySQL
+2025-09-07 10:58:05 [INFO]: 🌐 API Documentation: http://localhost:3000/api
+2025-09-07 10:58:05 [INFO]: ❤️  Health Check: http://localhost:3000/health
+2025-09-07 10:58:05 [INFO]: ✅ All systems operational!
+2025-09-07 10:58:05 [INFO]: 📋 Available API Endpoints:
+2025-09-07 10:58:05 [INFO]:    GET  /api - API overview
+2025-09-07 10:58:05 [INFO]:    GET  /api/events - List events (supports filtering)
+2025-09-07 10:58:05 [INFO]:    POST /api/events/:id/register - Register for event
+2025-09-07 10:58:05 [INFO]:    GET  /api/students/most-active - Top active students (BONUS)
+2025-09-07 10:58:05 [INFO]:    POST /api/attendance/mark - Mark attendance
+2025-09-07 10:58:05 [INFO]:    POST /api/feedback - Submit feedback
+2025-09-07 10:58:05 [INFO]:    GET  /api/reports/events/flexible - Flexible reporting (BONUS)
+2025-09-07 10:58:10 [INFO]: GET /api/reports/events/flexible - IP: ::1
+2025-09-07 11:00:22 [INFO]: GET /api/events - IP: ::1
+2025-09-07 11:00:41 [INFO]: GET /api/events/:id - IP: ::1
+2025-09-07 11:01:42 [INFO]: POST /api/events - IP: ::1
+2025-09-07 11:02:13 [INFO]: DELETE /api/events/1 - IP: ::1
+2025-09-07 11:02:43 [INFO]: GET /api/students - IP: ::1
+2025-09-07 11:03:06 [INFO]: POST /api/students - IP: ::1
+2025-09-07 11:03:32 [INFO]: GET /api/students/1 - IP: ::1
+2025-09-07 11:03:39 [INFO]: GET /api/students/501 - IP: ::1
+2025-09-07 11:03:53 [INFO]: GET /api/students/501/registrations - IP: ::1
+2025-09-07 11:04:00 [INFO]: GET /api/students/1/registrations - IP: ::1
+2025-09-07 11:04:36 [INFO]: POST /api/attendace/mark - IP: ::1
+2025-09-07 11:04:36 [ERROR]: Error: Not found - /api/attendace/mark
+2025-09-07 11:05:32 [INFO]: POST /api/attendance/mark - IP: ::1
+2025-09-07 11:11:49 [INFO]: 🚀 Campus Event Management Server running on port 3000
+2025-09-07 11:11:49 [INFO]: 📱 Environment: development
+2025-09-07 11:11:49 [INFO]: 🗄️  Database: MySQL
+2025-09-07 11:11:49 [INFO]: 🌐 API Documentation: http://localhost:3000/api
+2025-09-07 11:11:49 [INFO]: ❤️  Health Check: http://localhost:3000/health
+2025-09-07 11:11:49 [INFO]: ✅ All systems operational!
+2025-09-07 11:11:49 [INFO]: 📋 Available API Endpoints:
+2025-09-07 11:11:49 [INFO]:    GET  /api - API overview
+2025-09-07 11:11:49 [INFO]:    GET  /api/events - List events (supports filtering)
+2025-09-07 11:11:49 [INFO]:    POST /api/events/:id/register - Register for event
+2025-09-07 11:11:49 [INFO]:    GET  /api/students/most-active - Top active students (BONUS)
+2025-09-07 11:11:49 [INFO]:    POST /api/attendance/mark - Mark attendance
+2025-09-07 11:11:49 [INFO]:    POST /api/feedback - Submit feedback
+2025-09-07 11:11:49 [INFO]:    GET  /api/reports/events/flexible - Flexible reporting (BONUS)
+2025-09-07 11:11:54 [INFO]: POST /api/attendance/mark - IP: ::1
+2025-09-07 11:12:38 [INFO]: 🚀 Campus Event Management Server running on port 3000
+2025-09-07 11:12:38 [INFO]: 📱 Environment: development
+2025-09-07 11:12:38 [INFO]: 🗄️  Database: MySQL
+2025-09-07 11:12:38 [INFO]: 🌐 API Documentation: http://localhost:3000/api
+2025-09-07 11:12:38 [INFO]: ❤️  Health Check: http://localhost:3000/health
+2025-09-07 11:12:38 [INFO]: ✅ All systems operational!
+2025-09-07 11:12:38 [INFO]: 📋 Available API Endpoints:
+2025-09-07 11:12:38 [INFO]:    GET  /api - API overview
+2025-09-07 11:12:38 [INFO]:    GET  /api/events - List events (supports filtering)
+2025-09-07 11:12:38 [INFO]:    POST /api/events/:id/register - Register for event
+2025-09-07 11:12:38 [INFO]:    GET  /api/students/most-active - Top active students (BONUS)
+2025-09-07 11:12:38 [INFO]:    POST /api/attendance/mark - Mark attendance
+2025-09-07 11:12:38 [INFO]:    POST /api/feedback - Submit feedback
+2025-09-07 11:12:38 [INFO]:    GET  /api/reports/events/flexible - Flexible reporting (BONUS)
+2025-09-07 11:12:43 [INFO]: POST /api/attendance/mark - IP: ::1
+2025-09-07 11:13:38 [INFO]: 🚀 Campus Event Management Server running on port 3000
+2025-09-07 11:13:38 [INFO]: 📱 Environment: development
+2025-09-07 11:13:38 [INFO]: 🗄️  Database: MySQL
+2025-09-07 11:13:38 [INFO]: 🌐 API Documentation: http://localhost:3000/api
+2025-09-07 11:13:38 [INFO]: ❤️  Health Check: http://localhost:3000/health
+2025-09-07 11:13:38 [INFO]: ✅ All systems operational!
+2025-09-07 11:13:38 [INFO]: 📋 Available API Endpoints:
+2025-09-07 11:13:38 [INFO]:    GET  /api - API overview
+2025-09-07 11:13:38 [INFO]:    GET  /api/events - List events (supports filtering)
+2025-09-07 11:13:38 [INFO]:    POST /api/events/:id/register - Register for event
+2025-09-07 11:13:38 [INFO]:    GET  /api/students/most-active - Top active students (BONUS)
+2025-09-07 11:13:38 [INFO]:    POST /api/attendance/mark - Mark attendance
+2025-09-07 11:13:38 [INFO]:    POST /api/feedback - Submit feedback
+2025-09-07 11:13:38 [INFO]:    GET  /api/reports/events/flexible - Flexible reporting (BONUS)
+2025-09-07 11:13:42 [INFO]: POST /api/attendance/mark - IP: ::1
+2025-09-07 11:15:23 [INFO]: 🚀 Campus Event Management Server running on port 3000
+2025-09-07 11:15:23 [INFO]: 📱 Environment: development
+2025-09-07 11:15:23 [INFO]: 🗄️  Database: MySQL
+2025-09-07 11:15:23 [INFO]: 🌐 API Documentation: http://localhost:3000/api
+2025-09-07 11:15:23 [INFO]: ❤️  Health Check: http://localhost:3000/health
+2025-09-07 11:15:23 [INFO]: ✅ All systems operational!
+2025-09-07 11:15:23 [INFO]: 📋 Available API Endpoints:
+2025-09-07 11:15:23 [INFO]:    GET  /api - API overview
+2025-09-07 11:15:23 [INFO]:    GET  /api/events - List events (supports filtering)
+2025-09-07 11:15:23 [INFO]:    POST /api/events/:id/register - Register for event
+2025-09-07 11:15:23 [INFO]:    GET  /api/students/most-active - Top active students (BONUS)
+2025-09-07 11:15:23 [INFO]:    POST /api/attendance/mark - Mark attendance
+2025-09-07 11:15:23 [INFO]:    POST /api/feedback - Submit feedback
+2025-09-07 11:15:23 [INFO]:    GET  /api/reports/events/flexible - Flexible reporting (BONUS)
+2025-09-07 11:15:27 [INFO]: POST /api/attendance/mark - IP: ::1
+2025-09-07 11:15:51 [INFO]: POST /api/attendance/bulk-mark - IP: ::1
+2025-09-07 11:16:31 [INFO]: GET /api/attendance/event/:event_id - IP: ::1
+2025-09-07 11:16:40 [INFO]: GET /api/attendance/event/1 - IP: ::1
+2025-09-07 11:16:53 [INFO]: GET /api/attendance/stats - IP: ::1
+2025-09-07 11:17:11 [INFO]: GET /api/feedback/stats - IP: ::1
+2025-09-07 11:19:41 [INFO]: 🚀 Campus Event Management Server running on port 3000
+2025-09-07 11:19:41 [INFO]: 📱 Environment: development
+2025-09-07 11:19:41 [INFO]: 🗄️  Database: MySQL
+2025-09-07 11:19:41 [INFO]: 🌐 API Documentation: http://localhost:3000/api
+2025-09-07 11:19:41 [INFO]: ❤️  Health Check: http://localhost:3000/health
+2025-09-07 11:19:41 [INFO]: ✅ All systems operational!
+2025-09-07 11:19:41 [INFO]: 📋 Available API Endpoints:
+2025-09-07 11:19:41 [INFO]:    GET  /api - API overview
+2025-09-07 11:19:41 [INFO]:    GET  /api/events - List events (supports filtering)
+2025-09-07 11:19:41 [INFO]:    POST /api/events/:id/register - Register for event
+2025-09-07 11:19:41 [INFO]:    GET  /api/students/most-active - Top active students (BONUS)
+2025-09-07 11:19:41 [INFO]:    POST /api/attendance/mark - Mark attendance
+2025-09-07 11:19:41 [INFO]:    POST /api/feedback - Submit feedback
+2025-09-07 11:19:41 [INFO]:    GET  /api/reports/events/flexible - Flexible reporting (BONUS)
+2025-09-07 11:19:46 [INFO]: POST /api/feedback - IP: ::1
+2025-09-07 11:20:07 [INFO]: GET /api/feedback/event/:event_id - IP: ::1
+2025-09-07 11:20:23 [INFO]: GET /api/feedback/stats - IP: ::1
+2025-09-07 11:20:37 [INFO]: GET /api/reports/dashboard - IP: ::1
+2025-09-07 11:20:51 [INFO]: GET /api/events/popularity - IP: ::1
+2025-09-07 11:21:10 [INFO]: GET /api/students/participation-report - IP: ::1
+2025-09-07 11:21:23 [INFO]: GET /api/reports/students/participation - IP: ::1
+2025-09-07 11:21:39 [INFO]: GET /api/reports/students/participation - IP: ::1
+2025-09-07 11:22:17 [INFO]: GET /api/students/most-active?limit=3 - IP: ::1
+2025-09-07 11:22:47 [INFO]: GET /api/reports/events/flexible? - IP: ::1
+2025-09-07 11:23:04 [INFO]: GET /api/reports/events/flexible?event_type=Workshop&min_registrations=10&college_id=1 - IP: ::1
+2025-09-07 11:23:41 [INFO]: GET /api/reports/export?report_type=events&format=csv - IP: ::1
